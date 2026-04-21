@@ -169,27 +169,7 @@ This enforces referential integrity and maintains accurate rental linkage.
 
 The structure clearly reflects separation of concerns and full-stack integration.
 
-## 11. Screenshots Section (Insert in Final PDF)
-
-Add clear screenshots with captions in this order:
-
-1. Home/Customer page with customer list
-2. Car management page with availability status
-3. Booking page with live estimate and bill generation
-4. Billing page showing records and total revenue
-5. Postman request/response for booking API
-6. Database tables (customers, cars, rentals) in MySQL
-
-Suggested caption format:
-
-Figure 1: Customer Management - Add and View Customers
-Figure 2: Car Management - Add Car and Availability Tracking
-Figure 3: Booking Module - Bill Generation
-Figure 4: Billing Records - Revenue and Return Flow
-Figure 5: Rental API Test in Postman
-Figure 6: Database Schema and Stored Records
-
-## 12. Tech Stack
+## 11. Tech Stack
 
 - Java 17+/Spring Boot
 - Spring Data JPA/Hibernate
@@ -200,7 +180,7 @@ Figure 6: Database Schema and Stored Records
 - Node.js and npm
 - Postman
 
-## 13. Unique Points of the Project
+## 12. Unique Points of the Project
 
 - Strict layered architecture implementation
 - Service-layer billing logic (proper separation from controller)
@@ -208,7 +188,7 @@ Figure 6: Database Schema and Stored Records
 - End-to-end integration from UI to database
 - Clean and beginner-friendly code for academic demonstration
 
-## 14. Future Improvements
+## 13. Future Improvements
 
 - Add authentication and role-based access
 - Add update endpoints for customer and car entities
@@ -217,7 +197,7 @@ Figure 6: Database Schema and Stored Records
 - Add dashboard analytics (monthly rentals and revenue trends)
 - Deploy application to cloud environment
 
-## 15. Testing and Verification
+## 14. Testing and Verification
 
 ### Functional Testing
 
@@ -231,11 +211,11 @@ Figure 6: Database Schema and Stored Records
 - Verified with REST requests for all major flows
 - Booking response confirms bill calculation correctness
 
-## 16. Originality Declaration
+## 15. Originality Declaration
 
 I confirm that this project is my individual work. I understand that plagiarism from friends, seniors, or internet sources will result in zero marks.
 
-## 17. Submission Checklist
+## 16. Submission Checklist
 
 Before final submission, verify all items:
 
@@ -243,9 +223,8 @@ Before final submission, verify all items:
 - Public GitHub repository link added
 - Project documentation PDF attached (4-5 pages, max 10 MB)
 - Name, Roll Number, Batch/Program clearly mentioned
-- Screenshots added with readable captions
 - Final version only (no resubmission expected)
 
-## 18. Conclusion
+## 17. Conclusion
 
 The Car Rental Billing System successfully meets the capstone objective by implementing a complete full-stack workflow with clean architecture and functional business logic. It demonstrates practical understanding of frontend-backend integration, database modeling, REST API development, and service-level billing computation. The system is operational, testable, and suitable for academic evaluation.
